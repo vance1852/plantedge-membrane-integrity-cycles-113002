@@ -1,0 +1,105 @@
+{
+  "buffer": {
+    "start": 8,
+    "min": 2,
+    "reservePerTick": 1
+  },
+  "filters": {
+    "F1": {
+      "wash": 4,
+      "test": 2
+    },
+    "F2": {
+      "wash": 3,
+      "test": 2
+    },
+    "D": {
+      "independent": true
+    }
+  },
+  "offers": [
+    {
+      "filter": "F1",
+      "span": [
+        3,
+        6
+      ]
+    },
+    {
+      "filter": "F2",
+      "span": [
+        4,
+        7
+      ]
+    },
+    {
+      "filter": "F2",
+      "span": [
+        8,
+        11
+      ]
+    }
+  ],
+  "events": [
+    {
+      "device": "F1",
+      "kind": "received",
+      "action": "wash",
+      "at": 3
+    },
+    {
+      "device": "F1",
+      "kind": "normalizedFlux",
+      "span": [
+        4,
+        6
+      ],
+      "value": [
+        5,
+        6
+      ]
+    },
+    {
+      "device": "F1",
+      "kind": "pressure",
+      "fit": 2,
+      "span": [
+        4,
+        5
+      ],
+      "loss": [
+        0,
+        1
+      ]
+    },
+    {
+      "device": "F1",
+      "kind": "closed",
+      "fit": 2,
+      "port": "bypass",
+      "at": 5
+    },
+    {
+      "device": "F1",
+      "kind": "pressure",
+      "fit": 2,
+      "span": [
+        5,
+        7
+      ],
+      "loss": [
+        0,
+        1
+      ]
+    },
+    {
+      "device": "F1",
+      "kind": "buffer-in",
+      "span": [
+        7,
+        8
+      ],
+      "vol": 5
+    }
+  ]
+}
