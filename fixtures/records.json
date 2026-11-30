@@ -22,7 +22,7 @@
       "filter": "F1",
       "span": [
         3,
-        6
+        7
       ]
     },
     {
@@ -37,6 +37,27 @@
       "span": [
         8,
         11
+      ]
+    }
+  ],
+  "inflows": [
+    {
+      "source": "F2",
+      "span": [
+        3,
+        7
+      ],
+      "confirmedPerTick": 1
+    },
+    {
+      "source": "D",
+      "span": [
+        3,
+        7
+      ],
+      "confirmedPerTick": 1,
+      "eligibleFor": [
+        "local"
       ]
     }
   ],
